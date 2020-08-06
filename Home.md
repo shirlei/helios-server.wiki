@@ -1,3 +1,6 @@
-Bem vindo à wiki do projeto Helios IFSC.
+Bem vindo à wiki deste fork do projeto Helios, no qual foram realizadas diversas customizações para o público brasileiro.
 
-Para ter acesso a tutoriais, acesse o endereço [Sistema de Votação On-line Helios](http://dtic.ifsc.edu.br/sistemas/sistema-de-votacao-on-line-helios/).
+Para um tutorial de instalação detalhado, leia o README do projeto:
+
+https://github.com/shirlei/helios-server/blob/master/README.md
+
